@@ -62,4 +62,4 @@ The generator harness is isolated from the browser application and is documented
 
 ## Licensing
 
-Code is licensed under the MIT License. See [DATA_LICENSE.md](DATA_LICENSE.md) for the narrower treatment of authored content, model outputs, citations, and third-party material.
+Original code and authored content are licensed under [MITNC-1.0](LICENSE). See [DATA_LICENSE.md](DATA_LICENSE.md) for exclusions, including model outputs, citations, and third-party material.

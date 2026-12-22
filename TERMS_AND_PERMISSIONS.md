@@ -15,6 +15,6 @@ This record documents the project owner's confirmation. It does not claim that p
 - Exact provider and model identifiers are displayed with each output.
 - AI-generated text is labeled as AI-generated and is never represented as human-authored.
 - Provider marks remain the property of their owners.
-- Outputs are not placed under the repository's MIT or CC BY licenses.
+- The repository’s MITNC-1.0 license excludes model outputs.
 - No output is used as the sole source of factual or scholarly claims.
 - The project owner reviews current applicable terms before the public release.
